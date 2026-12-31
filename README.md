@@ -29,6 +29,7 @@ Prometheus 3.5 · Grafana 12.1 · Graylog 6.1 (MongoDB 7 + OpenSearch 2.15) · l
 - [Como testar](#como-testar)
 - [Decisões registradas](#decisões-registradas)
 - [Estrutura do repositório](#estrutura-do-repositório)
+- [Autoria](#autoria)
 
 ## Projeto Prático DevOps — Automação, Monitoramento e Observabilidade
 
@@ -735,3 +736,13 @@ fixa e `@MockitoBean`. São os mesmos executados pelo job `build` da pipeline.
         │   └── web/                # RequestContextFilter (MDC), @CurrentUser, paginação
         └── user/  wallet/  event/  odds/  bet/  settlement/  simulation/  admin/  stats/
 ```
+
+## Autoria
+
+Projeto feito em dupla por [Eduardo Fritsch Silva](https://github.com/Grogww) e
+[Guilherme Possenti](https://github.com/GuilhermePossenti).
+
+- **Eduardo:** estrutura inicial da aplicação, Dockerfile e compose base, pipeline de CI/CD e
+  publicação no GHCR, métricas da aplicação, dashboard de negócio, Graylog no compose e envio de logs.
+- **Guilherme:** Prometheus, base do Grafana e dashboard da aplicação, criação automática do input no
+  Graylog, script de carga e evidências.
